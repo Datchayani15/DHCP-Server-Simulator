@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>DHCP Server Simulator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>DHCP Server Simulator</h1>
+        <div class="panel">
+            <label>MAC Address:</label>
+            <input id="mac" placeholder="eg: AA:BB:CC:DD:EE:FF"/>
+            <label>Hostname:</label>
+            <input id="hostname" placeholder="optional"/>
+            <button onclick="requestIP()">Request IP</button>
+            <button onclick="releaseIP()">Release IP</button>
+        </div>
+
+        <div class="panel" id="result">
+        </div>
+
+        <div class="panel">
+            <h3>Current Leases</h3>
+            <button onclick="loadLeases()">Refresh</button>
+            <pre id="leases_pre">No data yet</pre>
+        </div>
+
+        <p><a href="/admin">Admin view</a></p>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>
